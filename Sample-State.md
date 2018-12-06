@@ -1,1 +1,7 @@
-##create sample state 
+```js
+{
+entities {},
+session {},
+ui {},
+errors{}
+}
