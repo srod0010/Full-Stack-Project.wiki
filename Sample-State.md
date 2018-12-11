@@ -24,15 +24,15 @@ entities: {
         date: 12/17/19,
         occurred: false,
         open: true
-      user_id: 2,
-      location_id: 2
+      userId: 2,
+      locationId: 2
     }
   },
   rsvps: {
   	1: {
     	id: 1,
-      event_id: 1,
-      user_id: 4,
+      eventId: 1,
+      userId: 4,
     }
   }
 }
