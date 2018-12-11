@@ -46,5 +46,5 @@ errors: {
     eventForm: ["Fill all required fields"],
     rsvpForm: ["Number attending cannot be 0"]
 },
-session: { session_token: ############ }
+session: { currentUser: username }
 }auto```
