@@ -38,7 +38,7 @@ column name | data type | details
 `event_id ` | integer   | not null, primary key
 `user_id` | integer | not null
 
-## 'joins table'
+## `joins table`
 
 column name | data type | details
 ----------- | --------- | --------------
