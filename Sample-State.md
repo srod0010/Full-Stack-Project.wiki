@@ -1,5 +1,4 @@
-```js
-{
+```auto{
 entities: {
   users: {
     1: {
@@ -48,4 +47,4 @@ errors: {
     rsvpForm: ["Number attending cannot be 0"]
 },
 session: { session_token: ############ }
-}
+}auto```
