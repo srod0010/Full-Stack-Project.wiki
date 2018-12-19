@@ -1,6 +1,6 @@
-Welcome to the Tea With Friends wiki!
+Welcome to the Meals With Strangers wiki!
 
-<http://www.teawithstrangers.com/>
+<https://meals-with-strangers.herokuapp.com/>
 
 **Check out our pages**
 * [MVP LIST](https://github.com/srod0010/Full-Stack-Project/wiki/MVP-LIST)
