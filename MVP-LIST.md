@@ -1,4 +1,4 @@
-# Tea With Friends
+# Meals With Strangers
 Tea with friends is a TeaWithStrangers clone. It is an application that encourages users to schedule (tea) time to connect with friends and provides them a convenient way to create events that friends can join.
 
 1. Choose City (1 day)
